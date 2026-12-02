@@ -8,7 +8,7 @@ Five Morphe patches for the official **NuvioTV 1.1.1** full Android TV app (`com
 
 1. Download and install [Morphe Manager](https://morphe.software/) on your phone or TV.
 2. Add the [NuvioTV Morphe patch source](https://morphe.software/add-source?github=liongalahad/liongalahad-nuviotv-morphe-patches). You can also enter `github.com/liongalahad/liongalahad-nuviotv-morphe-patches` in Manager.
-3. Expand the source, enable **Pre-release patches**, and refresh it. Select bundle **1.0.0-beta.2** for NuvioTV 1.1.1.
+3. Expand the source, enable **Pre-release patches**, and refresh it. Select bundle **1.0.0-beta.3** for NuvioTV 1.1.1.
 4. Import the official [NuvioTV 1.1.1 APK](https://github.com/NuvioMedia/NuvioTV/releases/tag/1.1.1) for the target ABI, or the official universal APK.
 5. To choose optional patches in Manager 1.27.0, enable Settings > Advanced > Expert mode, then select the NuvioTV bundle and the desired patches. Basic mode applies the recommended selection only. `Side-by-side installation` is selected by default and produces package `com.nuvio.morphe` with label `Nuvio Morphe`; deselect it only when replacement-install behavior is intended.
 6. Save the patched APK locally, then sideload and install it on your TV. The default side-by-side output installs beside the official app. A replacement output cannot upgrade the official app in place because the patched APK has a different signature.
@@ -32,7 +32,7 @@ Every run is isolated under `local/patches/<patch-id>/<timestamp>/`. See [Window
 ## Available patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0-beta.2](https://github.com/liongalahad/liongalahad-nuviotv-morphe-patches/releases/tag/v1.0.0-beta.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;5 patches total
+> **[v1.0.0-beta.3](https://github.com/liongalahad/liongalahad-nuviotv-morphe-patches/releases/tag/v1.0.0-beta.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;5 patches total
 <details open>
 <summary>📦 NuvioTV&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>

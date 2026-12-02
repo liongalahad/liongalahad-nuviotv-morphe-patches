@@ -4,6 +4,8 @@ Tested on 27 November 2026 in Brisbane. GitHub identified NuvioTV 1.1.1 as the l
 
 ## Repository update verification, 2 December 2026
 
+The beta.2 Android bundle passed local Manager import. Its public GitHub source metadata contained a timezone suffix that Morphe Manager 1.27.0 rejected. Beta.3 retains the same five patches and uses an offset-free date and time. CI checks the date format.
+
 GitHub still identified 1.1.1 as the latest stable app release. All five cached official APKs matched their published SHA-256 digests. The generated patch catalog and the CI matrix agree on stable version 1.1.1, version code 1081 and the five retained patches.
 
 | Artifact | SHA-256 |

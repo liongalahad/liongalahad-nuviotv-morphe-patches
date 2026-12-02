@@ -1,4 +1,16 @@
+# 1.0.0-beta.3
+
+Five Morphe patches for the official stable NuvioTV 1.1.1 Android TV APK (version code 1081).
+
+- Use the public GitHub source in Morphe Manager. Expand it, enable **Pre-release patches**, and refresh to select 1.0.0-beta.3.
+- The GitHub source metadata uses the date format expected by Android Morphe Manager.
+- Includes local storage and downloads, automatic same-folder subtitles, local subtitle import, SDH marking, and side-by-side installation.
+
+Physical Android TV acceptance remains a stable-release gate. The [validation report](https://github.com/liongalahad/liongalahad-nuviotv-morphe-patches/blob/main/testing/VALIDATION_1.1.1.md) covers the NuvioTV 1.1.1 emulator results.
+
 # 1.0.0-beta.2
+
+Superseded by 1.0.0-beta.3. Morphe Manager 1.27.0 rejects the timestamp in this release's GitHub source metadata.
 
 Five Morphe patches for the official stable NuvioTV 1.1.1 Android TV APK (version code 1081).
 

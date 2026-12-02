@@ -1,3 +1,3 @@
-a0febb545e1df3f8dd094706e0b2adaf8225be1c13c3bef04c0d7fd63b917eee  patches-1.0.0-beta.2.mpp
-55bcd0c830bd04a588aa635b63bc094b014b13bbe82a0cb5db9e56ce72fc12e6  patches-list.json
-8291c3d277a7d1d18b43caaf2841c9a2ebad9855f9a4e115093f22bb714f7d22  patches-bundle.json
+eb9e5dc3647cf19c309cddf31e1c78c52b367d0d2f8bca5e935ca93dd480f393  patches-1.0.0-beta.3.mpp
+511aa103a43221332f1bd86df1d22d0dfbb648d6fb61b32acdcc8b3672e614b3  patches-list.json
+ac98f454ed71c45482bd049b0f03e5e97b47d5636da66821652478924ce6c4bb  patches-bundle.json
