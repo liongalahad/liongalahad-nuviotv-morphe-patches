@@ -58,6 +58,14 @@ jobs:
           ./gradlew.bat :patches:clean --no-daemon
           ./gradlew.bat :extensions:extension:test :extensions:extension:lintDebug :patches:test :patches:generatePatchesList --no-daemon
           $list = Get-Content patches-list.json -Raw | ConvertFrom-Json
+          $source = Get-Content patches-bundle.json -Raw | ConvertFrom-Json -DateKind String
+          $sourceDate = [datetime]::MinValue
+          if (-not [datetime]::TryParseExact(
+              $source.created_at, "yyyy-MM-dd'T'HH:mm:ss",
+              [Globalization.CultureInfo]::InvariantCulture,
+              [Globalization.DateTimeStyles]::None, [ref]$sourceDate)) {
+            throw 'Morphe Manager expects created_at as a local date and time without an offset.'
+          }
           $manifests = Get-ChildItem testing/patches -Recurse -Filter patch.json |
             ForEach-Object { Get-Content $_.FullName -Raw | ConvertFrom-Json }
           $verifiedTags = @{}
