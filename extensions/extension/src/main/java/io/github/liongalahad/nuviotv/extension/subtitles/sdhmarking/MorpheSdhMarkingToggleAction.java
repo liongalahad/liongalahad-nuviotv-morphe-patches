@@ -1,4 +1,6 @@
-package io.github.liongalahad.nuviotv.extension.settings;
+package io.github.liongalahad.nuviotv.extension.subtitles.sdhmarking;
+
+import io.github.liongalahad.nuviotv.extension.settings.MorpheSettingsRefresh;
 
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -10,8 +12,8 @@ public final class MorpheSdhMarkingToggleAction implements Function0<Unit> {
     public static Function0<Unit> create() { return new MorpheSdhMarkingToggleAction(); }
 
     @Override public Unit invoke() {
-        MorpheSettingsRuntime.toggleSdhMarkingEnabled();
-        MorpheComposeModeAction.refreshSettingsPane();
+        SdhMarkingSettings.toggleSdhMarkingEnabled();
+        MorpheSettingsRefresh.refreshSettingsPane();
         return Unit.INSTANCE;
     }
 }
