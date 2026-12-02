@@ -1,6 +1,6 @@
 # NuvioTV Morphe Patches
 
-> This source now downloads the [combined Morphe bundle](https://github.com/liongalahad/morphe-patches/releases/tag/v1.1.0-beta.1) for NuvioTV and Stremio. New installs can [add the combined source directly](https://morphe.software/add-source?github=liongalahad/morphe-patches). Enable **Pre-release patches** for this bundle. If you added both original links, keep one source enabled to avoid duplicate patch choices.
+> This source downloads the [combined 1.2.0 beta](https://github.com/liongalahad/morphe-patches/releases/tag/v1.2.0) for Stremio Android TV and NuvioTV. [Add the combined source](https://morphe.software/add-source?github=liongalahad/morphe-patches) for regular-feed updates. Keep one patch source enabled if you added more than one of these links.
 
 Five Morphe patches for the official **NuvioTV 1.1.1** full Android TV app (`com.nuvio.tv`, version code 1081). Patch compatibility is pinned to this stable app release. Use the official universal APK or the APK for your device's ABI.
 
@@ -10,7 +10,7 @@ Five Morphe patches for the official **NuvioTV 1.1.1** full Android TV app (`com
 
 1. Download and install [Morphe Manager](https://morphe.software/) on your phone or TV.
 2. [Add the combined source](https://morphe.software/add-source?github=liongalahad/morphe-patches) in Manager.
-3. Expand the source, enable **Pre-release patches**, and refresh it. Select bundle **1.1.0-beta.1** for NuvioTV 1.1.1.
+3. Refresh the source to get the **1.2.0 beta** for NuvioTV 1.1.1.
 4. Import the official [NuvioTV 1.1.1 APK](https://github.com/NuvioMedia/NuvioTV/releases/tag/1.1.1) for the target ABI, or the official universal APK.
 5. To choose optional patches in Manager 1.27.0, enable Settings > Advanced > Expert mode, then select the NuvioTV bundle and the desired patches. Basic mode applies the recommended selection only. `Side-by-side installation` is selected by default and produces package `com.nuvio.morphe` with label `Nuvio Morphe`; deselect it only when replacement-install behavior is intended.
 6. Save the patched APK locally, then sideload and install it on your TV. The default side-by-side output installs beside the official app. A replacement output cannot upgrade the official app in place because the patched APK has a different signature.
