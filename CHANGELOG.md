@@ -1,3 +1,14 @@
+# 1.0.0-beta.2
+
+Five Morphe patches for the official stable NuvioTV 1.1.1 Android TV APK (version code 1081).
+
+- Local Media discovers same-folder subtitles and passes their languages to the player.
+- Local Downloads plays indexed files and their preferred subtitles offline.
+- Local subtitle import, SDH marking, and side-by-side installation remain available.
+- Verified all five patches in Android Morphe Manager, all 25 isolated patch and APK combinations, and 227 automated tests. See the repository's validation report for the emulator results.
+
+This patch bundle is a prerelease. Physical Android TV acceptance is pending. Obtain the official NuvioTV APK separately.
+
 # 1.0.0-beta.1
 
 First beta targeting NuvioTV 0.9.0-beta only, with all seven Morphe patches.
